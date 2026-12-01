@@ -1,6 +1,6 @@
 ---
 name: runsheet-shorts
-description: "Makes YouTube Shorts for the creator's channel and schedules them through Runsheet, start to finish with no questions. Reads the channel, picks topics, writes each script as scenes, and renders each Short on this computer as motion graphics in the style the creator picks (Studio, Kinetic, Neon, Pop or Editorial): a voice, scenes that slide, wipe and flood in, type and cards and numbers that land on their words, music and sound effects. Checks the frames and schedules it into the next open days. It also cuts Shorts out of the creator's own long videos, with captions that follow the speech. Use when the user asks to make Shorts, fill the week or month with videos, automate their channel's Shorts, cut Shorts or clips from a long video, podcast or stream, or run the weekly Shorts job."
+description: "Makes YouTube Shorts for the creator's channel and schedules them through Runsheet, start to finish with no questions. Reads the channel, picks topics, writes each script as scenes, and renders each Short on this computer as motion graphics in the style the creator picks (Studio, Kinetic, Neon, Pop, Editorial, Story or Town): a voice, scenes that slide, wipe and flood in, type and cards and numbers that land on their words, music and sound effects. Checks the frames and schedules it into the next open days. It also cuts Shorts out of the creator's own long videos, with captions that follow the speech. Use when the user asks to make Shorts, fill the week or month with videos, automate their channel's Shorts, cut Shorts or clips from a long video, podcast or stream, or run the weekly Shorts job."
 ---
 
 # Runsheet Shorts: from the channel to a scheduled Short, by itself
@@ -43,6 +43,8 @@ required tool or file is missing. Your own model writes every word; nothing here
 | `neon` | Dark and electric: a synthwave grid, glass panels, glowing type typed in, glitch cuts | Paid |
 | `pop` | Bright and playful: sticker cards with thick outlines, bouncy type, doodles and marker highlights | Paid |
 | `editorial` | A calm magazine page: big serif type set line by line, hairlines, numerals and whitespace | Paid |
+| `story` | Cinematic documentary: letterbox bars, film grain, serif titles pulled into focus, lower thirds and a drawn timeline | Paid |
+| `town` | A blocky 3D town from night to dawn: little people who talk and react, lit windows, a bulb-lit billboard and big captions (needs graphics acceleration on in Chrome or Edge) | Paid |
 
 Every video, script or clip, needs its own pass from `runsheet_start_video` (`kind: "short"`). A free Runsheet account
 makes one Short, ever, in `studio`. A paid plan makes its monthly number of Shorts in every style. A

@@ -43,7 +43,7 @@ Nothing else is downloaded: the frames are drawn in your own Chrome or Edge.
 | `perWeek` | 7 | How many Shorts a run schedules (one a day at most) |
 | `time` | `10:00` | The time of day each one goes public, in `timeZone` |
 | `timeZone` | yours | An IANA zone, such as `America/New_York` |
-| `style` | `studio` | The look of every Short: `studio`, `kinetic`, `neon`, `pop` or `editorial` (see below) |
+| `style` | `studio` | The look of every Short: `studio`, `kinetic`, `neon`, `pop`, `editorial`, `story` or `town` (see below) |
 | `theme` | `light` | `light` (cream) or `dark` (ink): the usual ground |
 | `accent` | `#ff4a36` | Your brand color; every other color is worked out from it |
 | `voice` | `en-US-EmmaMultilingualNeural` | Any Microsoft Edge neural voice |
@@ -65,11 +65,13 @@ Nothing else is downloaded: the frames are drawn in your own Chrome or Edge.
 | Neon | Dark and electric: a synthwave grid, glass panels, glowing type typed in, glitch cuts | Paid |
 | Pop | Bright and playful: sticker cards with thick outlines, bouncy type, doodles and marker highlights | Paid |
 | Editorial | A calm magazine page: big serif type set line by line, hairlines, numerals and whitespace | Paid |
+| Story | Cinematic documentary: letterbox bars, film grain, serif titles pulled into focus, lower thirds and a drawn timeline | Paid |
+| Town | A blocky 3D town from night to dawn: little people who talk and react, lit windows, a bulb-lit billboard and big captions (needs graphics acceleration on in Chrome or Edge) | Paid |
 
 Set one in the settings, or name it when you ask ("Make this week's Shorts in Neon"). Every style has its own
 transitions, music and sounds, so channels that use different styles never look alike.
 
-**What each plan makes.** A free Runsheet account makes one Short with this skill, in Studio, and has 5 writes through Claude (titles, descriptions, tags, scripts) in all. Starter makes
+**What each plan makes.** A free Runsheet account makes one Short with this skill, in Studio, and has 5 writes or YouTube changes through Claude (titles, descriptions, tags, scripts, schedules) in all. Starter makes
 15 Shorts a month, Creator 60 and Network 250, in every style, and writes without a limit. Each video gets a pass from Runsheet before it
 renders, and the paid styles come from Runsheet with that pass. A pass covers one video for two hours and
 six renders, so Claude can check and fix it before it is scheduled.
