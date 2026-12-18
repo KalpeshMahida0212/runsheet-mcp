@@ -1,5 +1,7 @@
 # runsheet-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kalpeshmahida0212-runsheet-mcp-cd0ace35/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kalpeshmahida0212-runsheet-mcp-cd0ace35)
+
 The local MCP server for [Runsheet](https://runsheet.buildifyapp.in), the YouTube autopilot.
 It connects Claude, Cursor or any MCP client to your YouTube channel, and uploads videos from your
 own machine straight to YouTube.
